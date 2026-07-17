@@ -1,0 +1,32 @@
+{
+  // Ctrl+Maj+P → "Exécuter la tâche"
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "1 · Installer les dépendances",
+      "type": "shell",
+      "command": "pip install -r requirements.txt",
+      "problemMatcher": []
+    },
+    {
+      "label": "2 · Lancer l'ETL",
+      "type": "shell",
+      "command": "python etl/run_etl.py",
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": []
+    },
+    {
+      "label": "3 · Tests de recette SQL",
+      "type": "shell",
+      "command": "psql -U postgres -d bi_salles_sport -f sql/03_controles.sql",
+      "group": { "kind": "test", "isDefault": true },
+      "problemMatcher": []
+    },
+    {
+      "label": "4 · Ouvrir la maquette du dashboard",
+      "type": "shell",
+      "command": "python -m webbrowser powerbi/maquette_dashboard.html",
+      "problemMatcher": []
+    }
+  ]
+}

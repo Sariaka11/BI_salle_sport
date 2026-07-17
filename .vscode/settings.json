@@ -1,0 +1,32 @@
+{
+  // L'interpréteur du venv : VS Code retrouve pandas et psycopg2 sans configuration.
+  "python.defaultInterpreterPath": "${workspaceFolder}/.venv/bin/python",
+  "python.terminal.activateEnvironment": true,
+  // Les imports (from config import PG) marchent parce que etl/ est dans le PYTHONPATH.
+  "python.analysis.extraPaths": ["${workspaceFolder}/etl"],
+  "python.analysis.typeCheckingMode": "basic",
+  "[python]": {
+    "editor.formatOnSave": false,
+    "editor.rulers": [100]
+  },
+  "[sql]": {
+    "editor.tabSize": 2
+  },
+  "files.exclude": {
+    "**/__pycache__": true,
+    "**/.pytest_cache": true
+  },
+  "files.associations": {
+    "*.sql": "postgres"
+  },
+  "sqltools.connections": [
+    {
+      "name": "BI Salles de sport",
+      "driver": "PostgreSQL",
+      "server": "localhost",
+      "port": 5432,
+      "database": "bi_salles_sport",
+      "username": "postgres"
+    }
+  ]
+}

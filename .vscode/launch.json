@@ -1,0 +1,33 @@
+{
+  // F5 pour lancer. Chaque configuration part de la racine du projet,
+  // ce qui garantit que les chemins relatifs de config.py fonctionnent.
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "ETL complet (E → T → L)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/etl/run_etl.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    },
+    {
+      "name": "ETL sans base (CSV seulement)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/etl/run_etl.py",
+      "args": ["--csv-only"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Transform seul (debug du nettoyage)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/etl/transform.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    }
+  ]
+}

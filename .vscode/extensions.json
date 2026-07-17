@@ -1,0 +1,10 @@
+{
+  // VS Code proposera ces extensions à l'ouverture du dossier.
+  "recommendations": [
+    "ms-python.python",              // interpréteur, débogueur, terminal
+    "ms-python.vscode-pylance",      // autocomplétion et détection d'erreurs
+    "mtxr.sqltools",                 // exécuter du SQL sans quitter VS Code
+    "mtxr.sqltools-driver-pg",       // pilote PostgreSQL pour SQLTools
+    "mechatroner.rainbow-csv"        // colorer les colonnes des CSV
+  ]
+}

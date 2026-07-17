@@ -1,0 +1,17 @@
+# Secrets : le .env contient ton mot de passe PostgreSQL. Il ne part JAMAIS sur Git.
+.env
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Sorties régénérables par l'ETL (le CSV source, lui, est versionné : c'est la vérité)
+data/processed/*.csv
+
+# Power BI et système
+*.pbix.bak
+.DS_Store
+Thumbs.db
